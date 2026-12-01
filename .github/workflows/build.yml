@@ -7,7 +7,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o DnD_RaceSystem_Fabric_1_21_5_src.zip -d app
+      - run: unzip -o ./*.zip -d app
       - uses: actions/setup-java@v4
         with:
           java-version: 21
